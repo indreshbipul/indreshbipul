@@ -5,7 +5,10 @@
   <img src="assets/hero-light.svg" width="830" alt="Hi, I'm Indresh. Exploring the space between code and cognition.">
 </picture>
 
-[**LinkedIn**](https://www.linkedin.com/in/indresh1/) &nbsp; / &nbsp; [**Email**](mailto:indreshvikrambipul1217@gmail.com)
+<p>
+  <a href="https://www.linkedin.com/in/indresh1/"><img src="assets/contact-linkedin.svg" width="99" height="24" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:indreshvikrambipul1217@gmail.com"><img src="assets/contact-email.svg" width="66" height="24" alt="Email"></a>
+</p>
 
 ## About me
 
@@ -42,7 +45,7 @@ What interests me most is bringing these capabilities into practical software sy
   </tbody>
 </table>
 
-## Projects
+## Selected projects
 
 ### EMC — Autonomous Coding Agent
 
