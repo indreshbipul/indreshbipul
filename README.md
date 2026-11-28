@@ -1,88 +1,61 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=HI,%20I'M%20INDRESH%20VIKRAM%20BIPUL&fontSize=40&fontAlignY=40&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%20Systems%20%E2%80%A2%20Cloud%20&%20DevOps&descAlignY=60&descAlign=50" alt="Indresh Vikram Bipul Banner" />
-</div>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-light-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="830" alt="Hi, I'm Indresh. Exploring the space between code and cognition.">
+</picture>
 
-<div align="left">
-  <img src="https://komarev.com/ghpvc/?username=indreshbipul&label=Visits&color=success&style=flat-square" alt="Profile views" />
-  <a href="https://www.linkedin.com/in/indresh1/"><img src="https://img.shields.io/badge/LinkedIn-Profile-blue?style=flat-square&logo=linkedin" alt="LinkedIn" /></a>
-  <a href="mailto:indreshvikrambipul1217@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=flat-square&logo=gmail" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Location-IIT%20Kharagpur-lightgrey?style=flat-square&logo=google-maps" alt="Location" />
-</div>
+[LinkedIn](https://www.linkedin.com/in/indresh1/) · [Email](mailto:indreshvikrambipul1217@gmail.com) · ![Profile views](https://komarev.com/ghpvc/?username=indreshbipul&style=flat-square&color=grey)
 
-<br />
+## About me
 
-Hey there 👋
+I'm a fourth-year undergraduate student at IIT Kharagpur, pursuing a B.Tech in Mechanical Engineering. I'm particularly interested in designing and building software systems that are reliable, scalable, and able to handle failures without compromising correctness. I enjoy working on backend architecture, distributed services, real-time communication, and the challenges that arise when multiple parts of a system need to work together reliably.
 
-I’m Indresh, a B.Tech (Mechanical Engineering) student at IIT Kharagpur, full-stack developer, and cloud practitioner. I make it my mission to build real-world, scalable software systems. Whether it's crafting AI-powered platforms, designing cloud-native architectures, or writing production-grade microservices, I build software the way real companies build it—secure, scalable, and race-condition safe.
+Lately, I've been exploring how we can build systems that go beyond predefined workflows and make decisions based on context, past experiences, and the information available to them. I'm interested in how such systems can maintain meaningful memory, reason through unfamiliar situations, decide which actions to take, and recognize when they should defer a decision to a human rather than act on uncertain information.
 
-Want to know more about me? [Check out my LinkedIn.](https://www.linkedin.com/in/indresh1/)
+What interests me most is bringing these capabilities into practical software systems, where the intelligence of an AI model is supported by reliable execution, persistent state, clear permission boundaries, and mechanisms for recovering from failures.
 
-<br />
+## Tech stack
 
-### 🛠️ Tech Stack
+**Programming languages** — Python, JavaScript, TypeScript, SQL  
+**Frontend** — React.js, Next.js, Tailwind CSS  
+**Backend & APIs** — Node.js, Express.js, FastAPI, REST APIs, GraphQL, WebSockets, Zod  
+**Databases & caching** — PostgreSQL, MongoDB, Redis, pgvector, Drizzle ORM  
+**Distributed systems** — Microservices, Apache Kafka, RabbitMQ, BullMQ, Event-driven Architecture  
+**Cloud & infrastructure** — AWS (EC2, S3, IAM, SES), Docker, Kubernetes, NGINX, Cloudflare (CDN, DNS)  
+**DevOps & automation** — Jenkins, CI/CD, Git, Playwright  
+**AI & ML** — LLMs, Transformers, AI Agents, RAG, vLLM, Embeddings, Fine-tuning (LoRA / QLoRA)  
+**Security** — JWT, Authentication & Authorization  
+**CS fundamentals** — Data Structures & Algorithms, Computer Networks, DBMS, System Design, Data Modeling, Indexing & Query Optimization  
 
-**Programming Languages** ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+## Projects
 
-**Frontend** ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) 
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white) 
-![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
+### [EMC — Autonomous Coding Agent](https://github.com/indreshbipul/EMC-AI-AGENT)
 
-**Backend & APIs** ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white) 
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white) 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+EMC is an autonomous coding agent built around a central LLM orchestrator that coordinates independent services for memory, embeddings, browser automation, vision, and context compaction. The agent can break down tasks, execute tools, observe the results, and continue working across multiple execution cycles.
 
-**Databases & Caching** ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white) 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) 
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+- **Agent orchestration:** A framework of 25+ dynamically registered tools with typed contracts, runtime validation, and application-controlled execution.
+- **Memory & context:** Persistent semantic, episodic, and behavioral memory using pgvector and confidence-weighted updates, alongside context compaction that preserves tool-call and response boundaries.
+- **Execution & debugging:** Isolated Docker sandboxes with browser-based observation through Playwright, allowing the agent to inspect application state, screenshots, and runtime errors.
+- **Reliability & control:** Asynchronous background processing, failure-aware retries, and human-in-the-loop permission controls. Stress tests achieved 99.95% job-processing reliability.
 
-**DevOps, Cloud & Infrastructure** ![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white) 
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white) 
-![AWS EC2](https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
-![AWS S3](https://img.shields.io/badge/AWS_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
-![AWS IAM](https://img.shields.io/badge/AWS_IAM-DD344C?style=for-the-badge&logo=amazoniam&logoColor=white)
-![AWS SES](https://img.shields.io/badge/AWS_SES-DD344C?style=for-the-badge&logo=amazonsimpleemailservice&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white) 
-![NGINX](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white) 
+**Built with:** TypeScript, Node.js, LLMs, PostgreSQL, pgvector, Drizzle ORM, BullMQ, Zod, Docker, Playwright, NGINX.
 
-**Tools & Security**
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
+### Fantasy Exchange — Real-Time Crypto Trading & AI Platform
 
----
+Fantasy Exchange is a distributed cryptocurrency dashboard and trading platform with a centralized API gateway, live market-data services, wallet and portfolio management, and an asynchronous transaction engine. The platform supports paper trading with weekly virtual funds and a real-trading mode with wallet top-up.
 
-### 🧩 Featured Projects
+- **Market data:** Persistent upstream WebSocket connections with dynamic per-coin client subscriptions, supported by a FastAPI service that aggregates and normalizes asset metadata.
+- **Transaction processing:** Dedicated processing, retry, and notification queues with idempotency-key protection to prevent duplicate transaction effects and distinguish recoverable failures from business errors.
+- **Wallet & ledger:** Service-oriented order execution, live price resolution, on-demand wallet provisioning, and an immutable append-only transaction ledger.
+- **Infrastructure:** Dockerized services deployed on AWS EC2, using Redis, NGINX, Cloudflare, and Jenkins-based CI/CD.
 
-#### 📈 **Fantasy Exchange — Real-Time Crypto Trading + AI Platform** *(Under Development)*
-A comprehensive real-time crypto trading and AI-powered analytics platform featuring a user dashboard, internal wallet, and AI-driven trading assistance.
-* **Frontend:** Built using **React.js** and **Tailwind CSS**.
-* **Backend & AI:** Developed with **Node.js** to handle secure user authentication, authorization, and trading APIs. Integrated **FastAPI** microservices to fetch live crypto prices and implemented **RAG-based AI pipelines** to generate intelligent trading insights using live and historical market data.
-* **Architecture:** Utilized **Redis** and **NGINX** for low-latency data delivery and to protect idempotency in wallet transaction services (ensuring duplicate requests do not result in multiple debits). Efficient storage of user and transaction records is handled by **MongoDB**.
-* **DevOps:** The entire system is containerized using **Docker** and deployed on **AWS** using a robust **Jenkins CI/CD** pipeline to automate build, test, and deployment processes.
+I'm currently working on RAG-based market analysis, time-series models, and AI-assisted trading automation.
 
-#### 🛒 **Loop — Full-Stack E-Commerce Web Application**
-A MERN-stack shopping platform with robust authentication and SKU-driven product management.
-* **Tech Stack:** React, Node.js, Express, MongoDB.
-* **Features:** Secure JWT-based authentication. Core features include product browsing, cart, and wishlist (completed). The admin panel and order management system are currently under development.
-* **Live Deployment:** [Check it out here](https://loop-shopping.netlify.app/)
+**Built with:** React.js, Tailwind CSS, Node.js, FastAPI, WebSockets, MongoDB, Redis, Docker, AWS, Jenkins, NGINX, Cloudflare.
 
----
+### Loop — Full-Stack E-Commerce Application
 
-### 🎯 What I Focus On
+Loop is a MERN-stack shopping application with JWT-based authentication and SKU-driven product management. It includes product browsing, shopping cart, and wishlist functionality. I'm working on extending it with an admin panel and order management system.
 
-I don’t just build features — **I build systems**:
-- 🔒 Secure authentication & authorization architectures
-- 🛑 Race-condition safe wallet and cart systems
-- ⚡ Real-time, low-latency data pipelines
-- 🧠 Seamless AI + backend integration
-- ☁️ Cloud-ready, Dockerized microservices
-- 🚀 CI/CD driven automated deployments
-
----
-
-### 📫 Let's Connect
-
-<p align="left">
-  <a href="mailto:indreshvikrambipul1217@gmail.com">📧 indreshvikrambipul1217@gmail.com</a> •
-</p>
+**Built with:** React.js, Node.js, Express.js, MongoDB, JWT.
