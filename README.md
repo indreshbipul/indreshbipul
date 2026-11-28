@@ -42,7 +42,7 @@ What interests me most is bringing these capabilities into practical software sy
   </tbody>
 </table>
 
-## Selected projects
+## Projects
 
 ### EMC — Autonomous Coding Agent
 
